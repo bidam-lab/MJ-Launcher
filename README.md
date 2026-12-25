@@ -1,3 +1,5 @@
+![MJ Launcher](mj-launcher-banner.png)
+
 # MJ-Launcher
 🎮 MJ Launcher
 
